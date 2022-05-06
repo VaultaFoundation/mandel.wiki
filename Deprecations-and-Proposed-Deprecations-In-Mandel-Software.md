@@ -17,7 +17,7 @@ For deprecations prior to the release of Mandel 3.0 please see https://github.co
 ## Significant notable proposed deprecations
 
 These proposed deprecations are seeking feedback from users
-* [Require producer authority ("BP key") to be a single K1 key for each produce](https://github.com/eosnetworkfoundation/mandel/issues/183)
+* [Require producer authority ("BP key") to be a single K1 key for each producer](https://github.com/eosnetworkfoundation/mandel/issues/183)
 * [remove direct YubiHSM support; replace with generic HSM support](https://github.com/eosnetworkfoundation/mandel/issues/110)
 
  
