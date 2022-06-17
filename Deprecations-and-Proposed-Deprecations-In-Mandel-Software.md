@@ -14,11 +14,10 @@ For deprecations prior to the release of Mandel 3.0 please see https://github.co
 | macOS support                                         |             -              |                                  -                                 |        -        |                               v3.0.0                               | [DUNE](https://github.com/eosnetworkfoundation/DUNE)<br>(native macOS support now best-effort)      |
 | cleos wast output                                     |             -              |                                  -                                 |        -        |                                 TBA                                | Use external tooling (wabt etc)             |
 | `/v1/chain/abi_bin_to_json`, `/v1/chain/abi_json_to_bin` |      2022/06/15           |   [v3.1.0-rc1](https://github.com/eosnetworkfoundation/mandel/releases/tag/v3.1.0-rc1)   |        -        |                                 TBA                                | Use eosjs or other client side conversion |
-
+|          Direct YubiHSM support                                             |            pre-3.1.0              |                                  [issue 110](https://github.com/eosnetworkfoundation/mandel/issues/110)                                 | -  |                                  TBA                                 |                     none at current time;<br>could continue to use old keosd with feature                     |
 ## Significant notable proposed deprecations
 
 These proposed deprecations are seeking feedback from users
 * [Require producer authority ("BP key") to be a single K1 key for each producer](https://github.com/eosnetworkfoundation/mandel/issues/183)
-* [remove direct YubiHSM support; replace with generic HSM support](https://github.com/eosnetworkfoundation/mandel/issues/110)
 
  
