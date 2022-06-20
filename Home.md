@@ -4,4 +4,4 @@
 
 ## [Deprecations and proposed deprecations in Mandel Release](Deprecations-and-Proposed-Deprecations-In-Mandel-Software)
 
-
+## [Proposed Development Procedure](Proposed-Development-Procedure)
